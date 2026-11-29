@@ -4,7 +4,7 @@
    Archivo: src/main.cpp
    Actividad 8: Introducción a POO - Motor de Juego de Naves (Clases, Objetos y Constructores)
    Docente: Mansilla Muñoz York
-   Estudiantes: Ian Quiroga, Santino Laudati y Dante Iglesias
+   Estudiante: Ian Quiroga - 5to 3ra
    Funcionalidad extra elegida: SISTEMA DE PUNTAJE (SCORE) encapsulado en la clase Nave
 ============================================================================================
 */

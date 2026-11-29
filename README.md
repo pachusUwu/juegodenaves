@@ -2,15 +2,11 @@
 
 Simulador de combate espacial en consola construido con clases (`Nave`, `Asteroide`, `Bala`), encapsulamiento y constructores. Funcionalidad extra implementada: **sistema de puntaje**.
 
-**E.E.S.T. N.° 1 "Eduardo Ader" – Vicente López** · Laboratorio de Programación 5° 3° · Grupo G03 · Prof. Mansilla Muñoz York E.
+**E.E.S.T. N.° 1 "Eduardo Ader" – Vicente López** · Laboratorio de Programación 5° 3° · Prof. Mansilla Muñoz York E.
 
-## Integrantes
+## Estudiante
 
-| Integrante | Rol |
-|---|---|
-| Ian Quiroga | Motor del juego, sistema de puntaje y correcciones |
-| Santino Laudati | Cuestionario, informe APA v7 y manual del usuario |
-| Dante Iglesias | Manual del programador, CHANGELOG, capturas y Dual-Remote |
+Ian Quiroga – 5.º 3.ª
 
 ## Controles
 
@@ -33,6 +29,6 @@ g++ src/main.cpp -o src/juegodenaves.exe
 
 ## Documentación
 
-- [Informe APA v7](docs/InformeEEST1_LPR2026_ACT08_G03_v1.0.0.pdf)
+- [Informe APA v7](docs/InformeEEST1_LPR2026_ACT08_QuirogaIan_v1.0.0.pdf)
 - [Manual del programador](docs/manuales/manual_programador_v1.0.0.pdf) · [Manual del usuario](docs/manuales/manual_usuario_v1.0.0.pdf)
 - [CHANGELOG](docs/CHANGELOG.md)
