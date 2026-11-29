@@ -9,6 +9,8 @@ version: v1.0.0
 salida: manual_usuario_v1.0.0.pdf
 ---
 
+**Autor:** Ian Quiroga – 5.º 3.ª · Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 # 1. Objetivo del juego
 
 Pilotás una nave espacial que debe sobrevivir a una lluvia de asteroides. Podés esquivarlos o destruirlos disparando. Cada asteroide destruido suma **10 puntos**. Empezás con **3 vidas** y perdés una cada vez que un asteroide choca contra tu nave. Cuando te quedás sin vidas, aparece la pantalla de *GAME OVER* con tu puntaje final.

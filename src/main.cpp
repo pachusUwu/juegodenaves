@@ -5,6 +5,7 @@
    Actividad 8: Introducción a POO - Motor de Juego de Naves (Clases, Objetos y Constructores)
    Docente: Mansilla Muñoz York
    Estudiante: Ian Quiroga - 5to 3ra
+   GitHub: pachusUwu (nombre visible: IanQuiroga)
    Funcionalidad extra elegida: SISTEMA DE PUNTAJE (SCORE) encapsulado en la clase Nave
 ============================================================================================
 */

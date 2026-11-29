@@ -8,6 +8,8 @@ Simulador de combate espacial en consola construido con clases (`Nave`, `Asteroi
 
 Ian Quiroga – 5.º 3.ª
 
+Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 ## Controles
 
 | Tecla | Acción |

@@ -9,6 +9,8 @@ version: v1.0.0
 salida: manual_programador_v1.0.0.pdf
 ---
 
+**Autor:** Ian Quiroga – 5.º 3.ª · Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 # 1. Propósito del documento
 
 Este manual técnico describe el motor del **Juego de Naves en Consola**: sus clases, atributos y métodos, el bucle principal, la detección de colisiones, la gestión de memoria dinámica y la funcionalidad extra de **puntaje**. Está dirigido a quien necesite mantener o ampliar el juego.
