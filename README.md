@@ -19,6 +19,8 @@ Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: *
 
 ## Compilar y ejecutar (Windows)
 
+Todos los comandos se escriben en la terminal integrada de Visual Studio Code (**Ctrl + Ñ**), con la carpeta `juegodenaves` abierta en VS Code. No se usa CMD, PowerShell ni MSYS2 por fuera de VS Code.
+
 ```powershell
 g++ src/main.cpp -o src/juegodenaves.exe
 .\src\juegodenaves.exe

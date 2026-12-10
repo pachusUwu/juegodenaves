@@ -100,6 +100,8 @@ Los asteroides y balas se crean con `new` y se guardan en `vector<Asteroide*>` y
 
 # 9. Compilación
 
+Todos los comandos se escriben en la terminal integrada de Visual Studio Code (**Ctrl + Ñ**), con la carpeta `juegodenaves` abierta en VS Code. No se usa CMD, PowerShell ni MSYS2 por fuera de VS Code.
+
 ```powershell
 g++ src/main.cpp -o src/juegodenaves.exe
 .\src\juegodenaves.exe

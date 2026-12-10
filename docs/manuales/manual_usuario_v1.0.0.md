@@ -17,6 +17,8 @@ Pilotás una nave espacial que debe sobrevivir a una lluvia de asteroides. Podé
 
 # 2. Cómo iniciar
 
+Todos los comandos se escriben en la terminal integrada de Visual Studio Code (**Ctrl + Ñ**), con la carpeta `juegodenaves` abierta en VS Code. No se usa CMD, PowerShell ni MSYS2 por fuera de VS Code.
+
 1. Abrí la carpeta `juegodenaves` en Visual Studio Code y la terminal (**Ctrl + Ñ**).
 2. Compilá (solo la primera vez):
 
